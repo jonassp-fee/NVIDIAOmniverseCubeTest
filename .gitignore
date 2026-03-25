@@ -1,0 +1,6 @@
+bin/
+obj/
+build/
+lib/
+src/OmniverseConnector/.vs
+.vscode
